@@ -12,31 +12,19 @@ The folder includes:
 
 [Download project files — Google Drive](https://drive.google.com/drive/folders/1yaTbJrwJf_9gN_FLJHISOdoJsC9d7jno?usp=sharing)
 
-## Project Gallery
-
-### Architectural Overview
-
-![Architectural overview](NoWalls.png)
-
-![Top view](TopShading.png)
-
-### Interior Design & Materials
-
-| Guild Hall | Alternative View |
-| :---: | :---: |
-| ![Guild Hall](GuildHall.png) | ![Guild Hall 1](GuildHall1.png) |
-
-| Rooms | Back Wall |
-| :---: | :---: |
-| ![Rooms](Rooms.png) | ![Back Wall](BackWall.png) |
-
-### Architectural Details
-
-![Stairs](Stairs.png)
-
 ## Development Process
 
-### 3D Modelling & Wireframe
+### 01 — Technical Drawings | AutoCAD
+
+Interpretation and adaptation of architectural reference
+drawings for the subsequent 3D reconstruction.
+
+![AutoCAD Plans](ViewsAutoCad.png)
+
+### 02 — 3D Modelling | Blender
+
+Reconstruction of the architectural structure based
+on the technical drawings.
 
 | Front View | Left View |
 | :---: | :---: |
@@ -44,7 +32,30 @@ The folder includes:
 
 ![Top Wireframe](TopRaw.png)
 
-### Technical Drawings — AutoCAD
+### 03 — Materials & Lighting
 
-![AutoCAD Plans](ViewsAutoCad.png)
+Application of materials, textures and lighting
+to define the visual appearance of the environment.
+
+| Guild Hall | Alternative View |
+| :---: | :---: |
+| ![Guild Hall](GuildHall.png) | ![Guild Hall](GuildHall1.png) |
+
+| Rooms | Back Wall |
+| :---: | :---: |
+| ![Rooms](Rooms.png) | ![Back Wall](BackWall.png) |
+
+### 04 — Architectural Details
+
+![Stairs](Stairs.png)
+
+### 05 — Final Environment
+
+Final architectural environment combining 3D modelling,
+materials, lighting and landscape design.
+
+![Architectural Overview](NoWalls.png)
+
+![Top View](TopShading.png)
+
 
